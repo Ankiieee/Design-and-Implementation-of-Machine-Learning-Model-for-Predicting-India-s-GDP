@@ -1,2 +1,8 @@
-# Design-and-Implementation-of-Machine-Learning-Model-for-Predicting-India-s-GDP
-A predictive dashboard to analyze and forecast India’s GDP using Machine Learning.
+# GDP Prediction & Analysis Dashboard
+
+## Overview
+This Streamlit app allows prediction of India's GDP using Linear Regression, Random Forest, and XGBoost. It also provides detailed analysis graphs.
+
+## Setup
+1. Clone or download the project folder.
+2. Create a virtual environment:
